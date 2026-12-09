@@ -1,0 +1,443 @@
+# **Ton programme personnel de formation Python**
+
+
+
+10 heures par semaine
+
+Départ : débutant absolu
+
+
+
+Avec 2 heures par jour, 5 jours par semaine, nous allons construire une formation progressive qui te permettra de devenir autonome en programmation, puis de progresser vers l'algorithmique, les projets complexes de 42, l'intelligence artificielle et les compétitions.
+
+Je te propose un premier parcours de **12 mois**, à raison de 40 heures environ par mois.
+
+Il ne s'agit pas d'une course. Si une notion demande deux semaines supplémentaires, nous prendrons ces deux semaines. La maîtrise compte davantage que la vitesse.
+
+# **1. Organisation de tes 2 heures quotidiennes**
+
+Chaque journée aura une structure régulière.
+
+# **02:00:00**
+
+Répartition de chaque séance
+
+**Cours et compréhension**\
+**25 min**
+
+**Exercices de programmation**\
+**45 min**
+
+**Algorithmique et raisonnement**\
+**25 min**
+
+**Projet et révision**\
+**25 min**
+
+## **Ton organisation hebdomadaire**
+
+| Jour     | Travail principal                  |
+| -------- | ---------------------------------- |
+| Lundi    | Apprendre de nouvelles notions     |
+| Mardi    | Exercices sur les notions apprises |
+| Mercredi | Approfondissement et logique       |
+| Jeudi    | Exercices difficiles et problèmes  |
+| Vendredi | Projet, révision et évaluation     |
+
+Samedi et dimanche : repos ou lecture facultative. Tu n'as pas besoin de travailler tous les jours pour progresser.
+
+# **2. Programme détaillé des 12 premiers mois**
+
+Voici notre feuille de route. Chaque mois correspond à environ 4 semaines et 40 heures de travail.
+
+## **Mois 1 — Découvrir Python et apprendre à programmer**
+
+Niveau débutant
+
+**Objectif :** comprendre les bases de la programmation et savoir écrire tes premiers programmes sans aide.
+
+| Semaine | Notions à maîtriser                                           |
+| ------- | ------------------------------------------------------------- |
+| 1       | Installation Python, terminal, IDE, syntaxe, variables, types |
+| 2       | Opérateurs, calculs, conversions, chaînes de caractères       |
+| 3       | Conditions `if`, `elif`, `else`, booléens et comparaisons     |
+| 4       | Boucles `for`, `while`, `break`, `continue`                   |
+
+Projets du mois :
+
+- Calculatrice.
+- Convertisseur de températures.
+- Jeu de devinette.
+- Calculateur de moyenne.
+- Pierre-Papier-Ciseaux.
+
+**Évaluation :** créer seul une application en terminal qui propose plusieurs opérations à l'utilisateur.
+
+## **Mois 2 — Fonctions et structures de données**
+
+**Objectif :** apprendre à organiser ton code et manipuler des données.
+
+| Semaine | Notions à maîtriser                           |
+| ------- | --------------------------------------------- |
+| 5       | Fonctions, paramètres, arguments et `return`  |
+| 6       | Listes, indexation, slicing et méthodes       |
+| 7       | Tuples, dictionnaires et ensembles            |
+| 8       | Chaînes avancées, compréhensions et unpacking |
+
+Projets :
+
+- Gestionnaire de contacts.
+- Gestionnaire de notes.
+- Analyseur de texte.
+- Gestionnaire de dépenses.
+
+**Évaluation :** construire un gestionnaire d'étudiants avec ajout, modification, suppression et recherche.
+
+## **Mois 3 — Python pratique et gestion des données**
+
+**Objectif :** savoir construire des programmes qui conservent et manipulent des informations.
+
+| Semaine | Notions à maîtriser                          |
+| ------- | -------------------------------------------- |
+| 9       | Fichiers, lecture et écriture                |
+| 10      | Exceptions et gestion des erreurs            |
+| 11      | Modules, imports et packages                 |
+| 12      | JSON, CSV, chemins et bibliothèques standard |
+
+Projets :
+
+- Gestionnaire de tâches avec sauvegarde.
+- Carnet d'adresses persistant.
+- Analyseur de fichiers.
+- Gestionnaire de stock.
+
+**Évaluation :** créer une application de gestion de tâches dont les données restent disponibles après fermeture du programme.
+
+## **Mois 4 — Algorithmique fondamentale**
+
+Début de l'entraînement aux compétitions
+
+**Objectif :** développer ton raisonnement logique.
+
+| Semaine | Notions à maîtriser                               |
+| ------- | ------------------------------------------------- |
+| 13      | Pseudocode, décomposition et invariants           |
+| 14      | Complexité temporelle et spatiale, notation Big O |
+| 15      | Recherche linéaire et recherche binaire           |
+| 16      | Algorithmes de tri : sélection, insertion, bulles |
+
+Projets :
+
+- Bibliothèque d'algorithmes de recherche.
+- Bibliothèque d'algorithmes de tri.
+- Classement automatique de résultats.
+
+**Évaluation :** implémenter les algorithmes étudiés sans utiliser les fonctions de tri toutes faites.
+
+## **Mois 5 — Structures de données et résolution de problèmes**
+
+| Semaine | Notions à maîtriser                                   |
+| ------- | ----------------------------------------------------- |
+| 17      | Piles et files                                        |
+| 18      | Listes chaînées                                       |
+| 19      | Récursivité                                           |
+| 20      | Hash tables, dictionnaires et ensembles en profondeur |
+
+Projets :
+
+- Gestionnaire de navigation avec pile.
+- Simulateur de file d'attente.
+- Liste chaînée personnalisée.
+- Résolveur de problèmes récursifs.
+
+**Évaluation :** expliquer la complexité de tes implémentations et justifier tes choix.
+
+## **Mois 6 — Programmation orientée objet**
+
+| Semaine | Notions à maîtriser                        |
+| ------- | ------------------------------------------ |
+| 21      | Classes, objets, attributs et méthodes     |
+| 22      | Constructeurs, encapsulation et propriétés |
+| 23      | Héritage, polymorphisme et composition     |
+| 24      | Méthodes spéciales et dataclasses          |
+
+Projets :
+
+- Système bancaire.
+- Gestionnaire de bibliothèque.
+- Jeu de combat en terminal.
+- Système de gestion scolaire.
+
+**Évaluation :** développer une application complète organisée autour de plusieurs classes.
+
+## **Mois 7 — Python avancé**
+
+**Objectif :** comprendre les mécanismes puissants du langage.
+
+| Semaine | Notions à maîtriser                         |
+| ------- | ------------------------------------------- |
+| 25      | Itérateurs et générateurs                   |
+| 26      | Décorateurs et closures                     |
+| 27      | Context managers et gestion des ressources  |
+| 28      | Typage avancé, annotations et introspection |
+
+Projets :
+
+- Générateur de données.
+- Décorateur de mesure du temps d'exécution.
+- Système de plugins.
+- Mini-interpréteur d'expressions mathématiques.
+
+## **Mois 8 — Ingénierie logicielle**
+
+**Objectif :** apprendre à développer comme un professionnel.
+
+| Semaine | Notions à maîtriser                                 |
+| ------- | --------------------------------------------------- |
+| 29      | Git, GitHub et gestion de versions                  |
+| 30      | Tests unitaires, pytest et debugging                |
+| 31      | Architecture, modularité et design patterns         |
+| 32      | Environnements virtuels, packaging, qualité du code |
+
+Projets :
+
+- Bibliothèque Python installable.
+- Application CLI professionnelle.
+- Projet avec tests automatisés.
+- Gestionnaire de fichiers modulaire.
+
+## **Mois 9 — Système, Linux et réseau**
+
+**Objectif :** comprendre comment les programmes communiquent avec le système d'exploitation et entre eux.
+
+| Semaine | Notions à maîtriser                                  |
+| ------- | ---------------------------------------------------- |
+| 33      | Linux, processus, permissions et commandes           |
+| 34      | Fichiers avancés, processus et signaux               |
+| 35      | Réseaux, sockets, TCP et UDP                         |
+| 36      | Threading, multiprocessing et introduction à asyncio |
+
+Projets :
+
+- Serveur TCP et client.
+- Application de chat.
+- Serveur HTTP minimal.
+- Gestionnaire de processus simplifié.
+
+## **Mois 10 — Algorithmique intermédiaire et compétitions**
+
+Objectif compétitif
+
+| Semaine | Notions à maîtriser                                  |
+| ------- | ---------------------------------------------------- |
+| 37      | Two pointers et sliding window                       |
+| 38      | Arbres, arbres binaires et heaps                     |
+| 39      | Graphes, BFS et DFS                                  |
+| 40      | Backtracking et programmation dynamique introductive |
+
+Projets :
+
+- Solveur de labyrinthe.
+- Solveur de Sudoku.
+- Système de recherche de chemin.
+- Résolution de problèmes chronométrés.
+
+Commence à participer à des concours de niveau débutant sur Codeforces et AtCoder.
+
+## **Mois 11 — Introduction à la Data Science et au Machine Learning**
+
+**Objectif :** commencer à utiliser Python pour exploiter les données et construire tes premiers modèles.
+
+| Semaine | Notions à maîtriser                            |
+| ------- | ---------------------------------------------- |
+| 41      | NumPy et calcul matriciel                      |
+| 42      | Pandas et nettoyage des données                |
+| 43      | Statistiques, probabilités et visualisation    |
+| 44      | Machine Learning, régression et classification |
+
+Projets :
+
+- Analyse d'un jeu de données.
+- Visualisation statistique.
+- Prédiction des prix immobiliers.
+- Classification de messages.
+
+## **Mois 12 — Premier projet d'intelligence artificielle**
+
+**Objectif :** comprendre les bases du Machine Learning et créer un projet exploitable.
+
+| Semaine | Notions à maîtriser                                |
+| ------- | -------------------------------------------------- |
+| 45      | Scikit-learn et préparation des données            |
+| 46      | Évaluation, validation et optimisation des modèles |
+| 47      | Introduction aux réseaux de neurones et PyTorch    |
+| 48      | Introduction aux LLM et intégration d'une API      |
+
+Projet final du premier parcours :
+
+**Créer un assistant intelligent qui :**
+
+- reçoit des questions ;
+- lit des documents PDF ;
+- recherche des informations ;
+- génère des réponses ;
+- conserve un historique ;
+- possède une interface simple.
+
+Ce sera ton premier projet intégrant Python et l'IA.
+
+# **3. La suite après les 12 premiers mois**
+
+Les 12 premiers mois constituent une première formation complète, mais pas une maîtrise totale de Python.
+
+Voici ce que nous poursuivrons ensuite :
+
+| Période indicative | Spécialisation                                                           |
+| ------------------ | ------------------------------------------------------------------------ |
+| Mois 13–15         | Graphes avancés, programmation dynamique, théorie des nombres            |
+| Mois 16–18         | Projets système inspirés de 42, shell, parsing et réseau                 |
+| Mois 19–21         | Backend, API, bases de données, Docker et déploiement                    |
+| Mois 22–24         | Deep Learning, Transformers, NLP et vision par ordinateur                |
+| Après 24 mois      | IA générative avancée, agents, optimisation et compétitions spécialisées |
+
+Ces durées sont indicatives. À 10 heures par semaine, certains domaines demanderont davantage de temps, particulièrement les mathématiques, l'algorithmique avancée et le Deep Learning.
+
+# **4. Tes ressources de travail**
+
+Ne multiplie pas les formations. Voici les ressources que je te recommande pour commencer.
+
+[Harvard CS50’s Introduction to Programming with Python](https://images.openai.com/static-rsc-4/IqPz5g8BFT6_K9pKBiWiZDK3MdNdeuk0dl7qxa7THNTShhghVypX9MBqzTnOYp722LROSCmIhXcIMD8g0GVy3-0J3z6DVwlhjBkNSQcmMse81xNinhGFgG3afoRs_kcD5lnWEDtoKiIBRoZWwYqaqbZ9FaFJhnbGYlGSF-9gR8Q?purpose=inline)
+
+**Cours principal : CS50P**
+
+[Suivre CS50 Python](https://cs50.harvard.edu/python/?utm_source=chatgpt.com)
+
+Pour apprendre les fondations avec des exercices et des problèmes.
+
+[GitHub - thevkrant/morse_code: Morse code is a method of transmitting text information as a series of on-off tones lights or clicks that can be directly understood by a skilled listener or observer without special equipment. It is named for Samuel F. B. Morse. Every character in the English language is substituted by a series of dots and dashes or something just singular dot or dash. · GitHub](https://images.openai.com/static-rsc-4/urfnHK6zfHhc4B3R1e0oqA7y8Vz4MVLbH4OkbEzp4ebiLf4GTPEzcrMq0g_u9dOKD9WtiCsX1xicbi1zCOCmsU7j0U2CpN8O76md71nd7cu1RcWbDdn6SDRiXMKinT5IfvrkoqB5kmNDq66qlVhyACf4H_8owV3q1znxDE3C7JE?purpose=inline)
+
+**Documentation officielle**
+
+[Python Tutorial](https://docs.python.org/3/tutorial/?utm_source=chatgpt.com)
+
+Pour apprendre à lire la documentation technique.
+
+[Exercism 💙 (@exercism_io) on X](https://images.openai.com/static-rsc-4/cxQ-dpPazxLtwd7bNN6M29QP2wTUAxSaJax2uVjpH48PMhMuPtzOiAS8RDfS4PxTmXrvhe-WHX-ZXO4IT_iWZGJCsbBtzsE8XauOh9wHzR9U40j1rphH1mvaq6Wc5cvZm05dZ9ElzKM7310tp2nLckRh2h4JevsuHTYTejT63hI?purpose=inline)
+
+**Exercices supplémentaires**
+
+[Exercism Python](https://exercism.org/tracks/python?utm_source=chatgpt.com)
+
+Pour t'entraîner et améliorer ton code.
+
+[Задача - 2101B - Codeforces](https://images.openai.com/static-rsc-4/TVIzi7B-Z0Yc4XiOuM0Y35k3sX3gljkUTjavvu0oAoz0AX0pNRoo5m0KYlV1UJGJF5KAFPY0zSvfs6nPRRG3qHUPOqPKdlLit81R5oI9pQnl0MFtMNyrUavxO9IJC5UtQFBOBj-3bJxdqmJoIyJSdZaD2r8YHXG9Cb3lzdhue7s?purpose=inline)
+
+**Compétitions à terme**
+
+[Codeforces](https://codeforces.com/?utm_source=chatgpt.com)
+
+À introduire progressivement à partir de l'algorithmique.
+
+# **5. Les règles de notre formation**
+
+Je te propose de respecter ces cinq règles :
+
+1. **Pas d'IA pour résoudre tes exercices.** Tu dois chercher et réfléchir toi-même.
+2. **Pas de copier-coller.** Tu dois comprendre et réécrire le code.
+3. **Un projet à la fin de chaque grand chapitre.**
+4. **Un contrôle chaque vendredi.** Tu dois pouvoir expliquer ce que tu as appris.
+5. **Pas de progression automatique.** Si tu ne maîtrises pas une notion, nous la retravaillons.
+
+Pour chaque notion, nous suivrons toujours cette méthode :
+
+1. Comprendre la théorie.
+2. Voir quelques exemples expliqués.
+3. Faire des exercices simples.
+4. Faire des exercices difficiles sans aide.
+5. Réaliser un mini-projet.
+6. Passer une évaluation.
+
+# **6. On commence : ta première semaine**
+
+**SEMAINE 1**
+
+À commencer maintenant
+
+# **Découverte de Python**
+
+Objectif : comprendre comment un programme fonctionne et écrire tes premières instructions.
+
+**Lundi — Environnement et premier programme**
+
+- Qu'est-ce que Python ?
+- Interpréteur et exécution.
+- Terminal et fichiers `.py`.
+- `print()`, commentaires et indentation.
+- Exercice : afficher des informations personnelles fictives.
+
+**Mardi — Variables et types**
+
+- Variables et affectation.
+- Entiers, nombres décimaux, chaînes et booléens.
+- `type()` et conversions.
+- Exercices de manipulation de variables.
+
+**Mercredi — Opérations**
+
+- Addition, soustraction, multiplication, division.
+- Division entière et modulo.
+- Comparaisons.
+- Exercices de calcul.
+
+**Jeudi — Entrées et sorties**
+
+- `input()`.
+- `print()`.
+- f-strings.
+- Conversion des données saisies.
+- Projet : calculatrice simple.
+
+**Vendredi — Évaluation**
+
+- Révision des quatre journées.
+- 5 exercices sans regarder les corrections.
+- Refaire la calculatrice sans tutoriel.
+- Écrire un bilan de ce que tu as compris.
+
+  **Résultat attendu**
+
+  Semaine validée
+
+  Tu dois savoir écrire, exécuter et expliquer un programme Python simple sans assistance.
+
+## **Ton premier objectif**
+
+Avant de commencer, vérifie que Python est installé sur ton Linux :
+
+```
+python3 --version
+```
+
+Puis :
+
+```
+mkdir -p ~/python-learning/week-01
+cd ~/python-learning/week-01
+nvim main.py
+```
+
+Dans ton premier fichier, écris :
+
+```
+print("Hello, Python!")
+```
+
+Exécute-le :
+
+```
+python3 main.py
+```
+
+C'est ton premier programme.
+
+**Notre prochaine étape :** je te propose de commencer par le cours 1 : comprendre ce qu'est Python, comment fonctionne un programme, ce qu'est un interpréteur et comment Python exécute tes instructions. Nous avancerons progressivement, avec des exercices que tu devras résoudre toi-même.
